@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Premium Portal</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+<div class="auth-wrapper">
+    <div class="auth-container">
+        
+        <div class="card" style="padding: 40px;">
+            <a href="index.html" class="text-brand-muted text-decoration-none mb-3 d-inline-block">&larr; Home</a>
+            <h2 class="text-brand-light tracking-tight" style="margin-bottom: 4px; font-weight: 700;">Welcome Back</h2>
+            <p class="text-brand-muted" style="margin-bottom: 24px; font-size: 0.95rem;">Log in to access your premium hub.</p>
+            <div class="brand-divider" style="margin-top: -15px; margin-bottom: 30px;"></div>
+
+            <form action="/login-endpoint" method="POST">
+                <!-- Phone Number -->
+                <div class="form-group">
+                    <label for="login-phone">Phone Number</label>
+                    <input type="tel" id="login-phone" name="phone" class="form-control" placeholder="123-456-7890" required autocomplete="tel">
+                </div>
+
+                <!-- Password -->
+                <div class="form-group" style="margin-bottom: 24px;">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" name="password" class="form-control" placeholder="••••••••" required autocomplete="current-password">
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-brand-light" style="width: 100%;">Log In</button>
+            </form>
+
+            <div class="toggle-text text-brand-muted">
+                Don't have an account yet? <a href="register.html">Register here</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

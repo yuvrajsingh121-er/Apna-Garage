@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Premium Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+<body>
+
+<div class="auth-wrapper">
+    <div class="auth-container">
+        
+        <div class="card" style="padding: 40px;">
+            <a href="index.html" class="text-brand-muted text-decoration-none mb-3 d-inline-block">&larr; Home</a>
+            <h2 class="text-brand-light tracking-tight" style="margin-bottom: 4px; font-weight: 700;">Create Account</h2>
+            <p class="text-brand-muted" style="margin-bottom: 24px; font-size: 0.95rem;">Join us by entering your details below.</p>
+            <div class="brand-divider" style="margin-top: -15px; margin-bottom: 30px;"></div>
+
+            <form action="/register-endpoint" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reg-firstname">First Name</label>
+                        <input type="text" id="reg-firstname" name="firstname" class="form-control" placeholder="John" required autocomplete="given-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-fullname">Full Name</label>
+                        <input type="text" id="reg-fullname" name="fullname" class="form-control" placeholder="John Doe" required autocomplete="name">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reg-phone">Phone</label>
+                        <input type="tel" id="reg-phone" name="phone" class="form-control" placeholder="+1 (555) 000-0000" required autocomplete="tel">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">Gmail / Email</label>
+                        <input type="email" id="reg-email" name="email" class="form-control" placeholder="example@gmail.com" required autocomplete="email">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reg-state">State <span style="font-size: 11px; opacity: 0.6;">(Optional)</span></label>
+                        <input type="text" id="reg-state" name="state" class="form-control" placeholder="CA" autocomplete="address-level1">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-city">City</label>
+                        <input type="text" id="reg-city" name="city" class="form-control" placeholder="Los Angeles" required autocomplete="address-level2">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reg-zip">Zip Code</label>
+                        <input type="text" id="reg-zip" name="zip" class="form-control" placeholder="90001" required autocomplete="postal-code">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-vehicle">Vehicle No.</label>
+                        <input type="text" id="reg-vehicle" name="vehicle_no" class="form-control" placeholder="DL 3C AB 1234" required>
+                    </div>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 24px;">
+                    <label for="reg-password">Password</label>
+                    <input type="password" id="reg-password" name="password" class="form-control" placeholder="••••••••" required autocomplete="new-password">
+                </div>
+
+                <button type="submit" class="btn btn-brand-light" style="width: 100%;">Register Account</button>
+            </form>
+
+            <div class="toggle-text text-brand-muted">
+                Already have an account? <a href="login.html">Log In here</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

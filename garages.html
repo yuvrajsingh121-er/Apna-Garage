@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nearest Partner Garages | Apna Garage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-brand-black sticky-top border-bottom border-secondary-subtle">
+        <div class="container">
+            <a class="navbar-brand fw-bold tracking-wide text-brand-light" href="index.html">
+                <i class="bi bi-vector-pen me-2"></i>APNA GARAGE
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-2">
+                    <li class="nav-item"><a class="nav-link text-brand-muted" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-brand-muted" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link text-brand-muted" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-brand-muted" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="booking.html" class="btn btn-brand-outline btn-sm px-4 rounded-0 fw-bold">BOOK NOW</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-brand-black text-brand-light py-5 border-bottom border-secondary-subtle">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold tracking-tight text-uppercase">Partner Garages Near You</h1>
+            <p class="lead text-brand-muted mx-auto fw-light mb-4" style="max-width: 600px;">
+                We don't own workshops. We connect you with the highest-rated local mechanic stations around your live location.
+            </p>
+            <div class="row justify-content-center">
+                <div class="col-md-6 col-lg-5">
+                    <div class="input-group mb-3">
+                        <span class="bg-brand-charcoal border-secondary-subtle text-brand-muted input-group-text rounded-start-pill"><i class="bi bi-geo-alt-fill text-brand-slate"></i></span>
+                        <input type="text" class="form-control bg-brand-charcoal border-secondary-subtle text-brand-light" id="userLocationInput" value="Robertsganj, Uttar Pradesh" placeholder="Enter Pincode or City...">
+                        <button class="btn btn-brand-light px-4 rounded-end-pill fw-bold" type="button" onclick="filterGarages()">REFRESH STATIONS</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-brand-light">
+        <div class="container py-3">
+            <div class="row g-4" id="garagesContainer">
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card bg-brand-black border-secondary-subtle text-brand-light h-100 p-2">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <img src="assets/photo-1619642751034-765dfdf7c58e.avif" alt="Express Care Station" class="img-fluid rounded-3 mb-2">
+                                    <h4 class="fw-bold text-uppercase fs-5 mb-1">Apex Auto Mechanics</h4>
+                                    <span class="text-brand-muted small fw-light"><i class="bi bi-pin-map-fill me-1 text-brand-slate"></i> 1.2 km away</span>
+                                </div>
+                                <span class="badge bg-success px-2 py-1"><i class="bi bi-star-fill me-1"></i> 4.8</span>
+                            </div>
+                            <p class="text-brand-muted small fw-light flex-grow-1">Specialized in German diagnostics, brake systems calibrations, and sudden breakdown recovery assistance.</p>
+                            <div class="bg-brand-charcoal p-3 rounded-3 mb-3 border border-secondary-subtle">
+                                <span class="d-block small text-brand-muted mb-1">Platform Verified Benefits:</span>
+                                <span class="small d-block text-brand-light"><i class="bi bi-check2 text-brand-slate me-2"></i>Free Pick & Drop Included</span>
+                                <span class="small d-block text-brand-light"><i class="bi bi-check2 text-brand-slate me-2"></i>100% Genuine Spare Spares Only</span>
+                            </div>
+                            <hr class="border-secondary-subtle my-2">
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <span class="small text-brand-muted">Aggregator Slot: <strong class="text-brand-light">Available</strong></span>
+                                <a href="booking.html?garage=Apex Auto Mechanics" class="btn btn-brand-light btn-sm px-4">Select Garage</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card bg-brand-black border-secondary-subtle text-brand-light h-100 p-2">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <img src="assets/photo-1675034743372-672c3c3f8377.avif" alt="Express Care Station" class="img-fluid rounded-3 mb-2">
+                                    <h4 class="fw-bold text-uppercase fs-5 mb-1">Matrix Detailing Hub</h4>
+                                    <span class="text-brand-muted small fw-light"><i class="bi bi-pin-map-fill me-1 text-brand-slate"></i> 2.7 km away</span>
+                                </div>
+                                <span class="badge bg-success px-2 py-1"><i class="bi bi-star-fill me-1"></i> 4.6</span>
+                            </div>
+                            <p class="text-brand-muted small fw-light flex-grow-1">Premium detailing specialists equipped with modern pressurized paint booths and deep steam upholstery extraction machines.</p>
+                            <div class="bg-brand-charcoal p-3 rounded-3 mb-3 border border-secondary-subtle">
+                                <span class="d-block small text-brand-muted mb-1">Platform Verified Benefits:</span>
+                                <span class="small d-block text-brand-light"><i class="bi bi-check2 text-brand-slate me-2"></i>9H Certified Materials Only</span>
+                                <span class="small d-block text-brand-light"><i class="bi bi-check2 text-brand-slate me-2"></i>Live Progress Tracking Dashboard</span>
+                            </div>
+                            <hr class="border-secondary-subtle my-2">
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <span class="small text-brand-muted">Aggregator Slot: <strong class="text-brand-light">Available</strong></span>
+                                <a href="booking.html?garage=Matrix Detailing Hub" class="btn btn-brand-light btn-sm px-4">Select Garage</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card bg-brand-black border-secondary-subtle text-brand-light h-100 p-2">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <img src="assets/photo-1619642751034-765dfdf7c58e.avif" alt="Express Care Station" class="img-fluid rounded-3 mb-2">
+                                    <h4 class="fw-bold text-uppercase fs-5 mb-1">Express Care Station</h4>
+                                    <span class="text-brand-muted small fw-light"><i class="bi bi-pin-map-fill me-1 text-brand-slate"></i> 4.1 km away</span>
+                                </div>
+                                <span class="badge bg-success px-2 py-1"><i class="bi bi-star-fill me-1"></i> 4.5</span>
+                            </div>
+                            <p class="text-brand-muted small fw-light flex-grow-1">Known for high efficiency periodic services, generic engine oil changes, and fluid top-up tune-ups.</p>
+                            <div class="bg-brand-charcoal p-3 rounded-3 mb-3 border border-secondary-subtle">
+                                <span class="d-block small text-brand-muted mb-1">Platform Verified Benefits:</span>
+                                <span class="small d-block text-brand-light"><i class="bi bi-check2 text-brand-slate me-2"></i>90 Mins Super-Fast Servicing</span>
+                                <span class="small d-block text-brand-light"><i class="bi bi-check2 text-brand-slate me-2"></i>Transparent Digital Health Invoices</span>
+                            </div>
+                            <hr class="border-secondary-subtle my-2">
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <span class="small text-brand-muted">Aggregator Slot: <strong class="text-brand-light">Available</strong></span>
+                                <a href="booking.html?garage=Express Care Station" class="btn btn-brand-light btn-sm px-4">Select Garage</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-black text-brand-muted py-4 border-top border-secondary-subtle small">
+        <div class="container">
+            <div class="text-center">
+                <span class="text-brand-light fw-bold tracking-wider">APNA GARAGE</span> &copy; 2026. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function filterGarages() {
+            let input = document.getElementById('userLocationInput').value;
+            alert("Fetching and syncing active workshops filtered near: " + input);
+        }
+    </script>
+    <script>
+        const requestedService = new URLSearchParams(window.location.search).get('service');
+        if (requestedService) {
+            document.querySelectorAll('a[href^="booking.html?garage="]').forEach(link => {
+                const bookingUrl = new URL(link.getAttribute('href'), window.location.href);
+                bookingUrl.searchParams.set('service', requestedService);
+                link.href = bookingUrl.pathname.split('/').pop() + bookingUrl.search;
+            });
+        }
+    </script>
+</body>
+</html>

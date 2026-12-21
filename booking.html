@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an Appointment | Apna Garage</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. NAVIGATION BAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-brand-black sticky-top border-bottom border-secondary-subtle">
+        <div class="container">
+            <a class="navbar-brand fw-bold tracking-wide text-brand-light" href="index.html">
+                <i class="bi bi-vector-pen me-2"></i>APNA GARAGE
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-2">
+                    <li class="nav-item"><a class="nav-link text-brand-muted" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-brand-muted" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link text-brand-muted" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-brand-muted" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="booking.html" class="btn btn-brand-outline btn-sm px-4 rounded-0 fw-bold">BOOK NOW</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. BOOKING FORM SECTION -->
+    <section class="py-5 bg-brand-light" style="min-height: 85vh;">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    
+                    <!-- Form Header Wrapper -->
+                    <div class="text-center mb-5">
+                        <h1 class="fw-bold tracking-tight text-brand-charcoal text-uppercase">Schedule Service</h1>
+                        <p class="text-brand-charcoal opacity-75 fw-light">Fill out your vehicle specifications and scheduling preferences below.</p>
+                        <div class="brand-divider mx-auto bg-brand-slate"></div>
+                    </div>
+
+                    <!-- Main Booking Form Card -->
+                    <div class="card bg-brand-black border-secondary-subtle rounded-0 text-brand-light shadow-lg p-4 p-md-5">
+                        <form id="bookingForm" onsubmit="event.preventDefault(); alert('Appointment Registered Successfully!');">
+                            
+                            <!-- SECTION I: CLIENT DETAILS -->
+                            <h5 class="text-brand-slate text-uppercase tracking-wide fw-bold mb-4 border-bottom border-secondary-subtle pb-2"><i class="bi bi-person me-2"></i> Contact Information</h5>
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-6">
+                                    <label for="clientName" class="form-label small text-brand-muted uppercase">Full Name</label>
+                                    <input type="text" class="form-control bg-brand-charcoal border-secondary-subtle text-brand-light rounded-0" id="clientName" placeholder="John Doe" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="clientPhone" class="form-label small text-brand-muted">Phone Number</label>
+                                    <input type="tel" class="form-control bg-brand-charcoal border-secondary-subtle text-brand-light rounded-0" id="clientPhone" placeholder="+91 XXXXX XXXXX" required>
+                                </div>
+                            </div>
+
+                            
+                            <!-- booking.html ke form ke andar Section II ke pehle ise jodiye -->
+                            <div class="mb-4">
+                                <label for="selectedGarage" class="form-label small text-brand-muted">Selected Partner Workshop</label>
+                                <input type="text" class="form-control bg-brand-charcoal border-secondary-subtle text-brand-light rounded-0 fw-bold" id="selectedGarage" readonly style="color: #7F848C !important;">
+                                <span class="small text-brand-muted fst-italic">Note: You are booking an appointment strictly with this aggregator partner station.</span>
+                            </div>
+
+                            <!-- SECTION II: VEHICLE LOGISTICS -->
+                            <h5 class="text-brand-slate text-uppercase tracking-wide fw-bold mb-4 border-bottom border-secondary-subtle pb-2"><i class="bi bi-car-front me-2"></i> Vehicle Configuration</h5>
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-6">
+                                    <label for="vehicleModel" class="form-label small text-brand-muted">Vehicle Make & Model</label>
+                                    <input type="text" class="form-control bg-brand-charcoal border-secondary-subtle text-brand-light rounded-0" id="vehicleModel" placeholder="e.g., Honda City, Hyundai i20" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="serviceType" class="form-label small text-brand-muted">Required Service Package</label>
+                                    <select class="form-select bg-brand-charcoal border-secondary-subtle text-brand-light rounded-0" id="serviceType" required>
+                                        <option value="" selected disabled>Select a Solution...</option>
+                                        <option value="fluid-service">Standard Fluid Service (₹1,999)</option>
+                                        <option value="full-check">Full Systems Check (₹3,499)</option>
+                                        <option value="brake-care">Brake Caliper Care (₹1,199)</option>
+                                        <option value="suspension">Suspension Tuning (₹2,899)</option>
+                                        <option value="wash-wax">Deep Eco Clean & Wax (₹1,499)</option>
+                                        <option value="ceramic">Ceramic Matrix Shield (₹9,999)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <!-- SECTION III: SCHEDULE METRICS -->
+                            <h5 class="text-brand-slate text-uppercase tracking-wide fw-bold mb-4 border-bottom border-secondary-subtle pb-2"><i class="bi bi-clock me-2"></i> Time Allocation</h5>
+                            <div class="row g-3 mb-5">
+                                <div class="col-md-6">
+                                    <label for="bookingDate" class="form-label small text-brand-muted">Preferred Date</label>
+                                    <input type="date" class="form-control bg-brand-charcoal border-secondary-subtle text-brand-light rounded-0" id="bookingDate" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="bookingTime" class="form-label small text-brand-muted">Preferred Time Slot</label>
+                                    <select class="form-select bg-brand-charcoal border-secondary-subtle text-brand-light rounded-0" id="bookingTime" required>
+                                        <option value="" selected disabled>Select Time Slot...</option>
+                                        <option value="morning">Morning (09:00 AM - 12:00 PM)</option>
+                                        <option value="afternoon">Afternoon (12:00 PM - 04:00 PM)</option>
+                                        <option value="evening">Evening (04:00 PM - 08:00 PM)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- SUBMIT TRIGGER BUTTON -->
+                            <div class="text-center d-grid">
+                                <button type="submit" class="btn btn-brand-light btn-lg rounded-0 fw-bold tracking-wide py-3">CONFIRM STRUCTURAL BOOKING</button>
+                            </div>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. BOTTOM FOOTER SECTION -->
+    <footer class="bg-brand-black text-brand-muted py-4 border-top border-secondary-subtle small">
+        <div class="container">
+            <div class="row align-items-center gy-3">
+                <div class="col-md-6 text-center text-md-start">
+                    <span class="text-brand-light fw-bold tracking-wider">APNA GARAGE</span> &copy; 2026. All Rights Reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="index.html" class="text-brand-muted text-decoration-none mx-2">Home</a>
+                    <a href="services.html" class="text-brand-muted text-decoration-none mx-2">Services</a>
+                    <a href="booking.html" class="text-brand-muted text-decoration-none mx-2">Booking</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script>
+        const bookingParams = new URLSearchParams(window.location.search);
+        const garageField = document.getElementById('selectedGarage');
+        const serviceField = document.getElementById('serviceType');
+        const selectedGarage = bookingParams.get('garage');
+        const selectedService = bookingParams.get('service');
+
+        if (selectedGarage && garageField) garageField.value = selectedGarage;
+        if (selectedService && serviceField) {
+            const matchingOption = Array.from(serviceField.options).find(option =>
+                option.value === selectedService || option.text.trim().toLowerCase() === selectedService.trim().toLowerCase()
+            );
+            if (matchingOption) serviceField.value = matchingOption.value;
+        }
+    </script>
+</body>
+</html>

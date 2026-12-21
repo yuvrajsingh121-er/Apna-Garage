@@ -1,0 +1,315 @@
+/* ==========================================
+   HYPER-PREMIUM HYBRID RACING RED & MATTE BLACK
+   ========================================== */
+
+:root {
+    /* Pure Premium Luxury Gradients */
+    --brand-bg-light: #F8FAFC;       /* Off-white canvas for bright sections */
+    --brand-card-dark: #363636;      /* Layered Carbon Grey for clean card separations */
+    --brand-deep-black: #17191c;     /* True Velvet Matte Black for main dark backgrounds */
+    
+    /* Energetic Accent */
+    --brand-neon-red: gold;       /* High-visibility Laser Crimson Red */
+    --brand-text-dark: #596176;      /* Deep Slate for high-readability on light body */
+    --brand-text-muted: #94A3B8;     /* Tech Grey for subtle structural subtext */
+    
+    /* Smooth Architecture Border Radius */
+    --brand-radius-lg: 16px;
+    --brand-radius-md: 12px;
+    --brand-radius-sm: 8px;
+    
+    /* Luxury Soft Shadow Pack */
+    --brand-shadow: 0 10px 30px rgba(225, 29, 72, 0.05);
+    --brand-shadow-lg: 0 20px 40px rgba(11, 12, 14, 0.4);
+}
+
+/* --- Base Body Overrides --- */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--brand-bg-light);
+    color: var(--brand-text-dark);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- Helper Utilities --- */
+.tracking-tight { letter-spacing: -0.03em; }
+.tracking-wide { letter-spacing: 0.06em; }
+
+.brand-divider {
+    width: 45px;
+    height: 4px;
+    background-color: var(--brand-neon-red) !important;
+    border-radius: 20px;
+    margin-top: 14px;
+}
+
+.img-card {
+    border-radius: var(--brand-radius-lg) !important;
+    box-shadow: var(--brand-shadow);
+    transition: all 0.3s ease;
+    background-image: linear-gradient(135deg, rgba(223, 149, 12, 0.15), rgba(11, 12, 14, 0.15)), url('assets\photo-1731584778026-fcc9d132698a.avif');
+    background-size: cover;
+    background-position: center;
+
+}
+
+/* --- Global Color Utility Wrappers --- */
+.bg-brand-black { background-color: var(--brand-deep-black) !important; }
+.bg-brand-charcoal { background-color: var(--brand-card-dark) !important; }
+.bg-brand-light { background-color: var(--brand-bg-light) !important; }
+.bg-brand-slate { background-color: var(--brand-neon-red) !important; }
+
+.text-brand-light { color: var(--brand-bg-light) !important; }
+.text-brand-muted { color: var(--brand-text-muted) !important; }
+.text-brand-slate { color: var(--brand-neon-red) !important; } 
+.text-brand-charcoal { color: var(--brand-text-dark) !important; }
+
+/* --- Navbar Glassmorphism Architecture --- */
+.navbar {
+    padding-top: 0.9rem;
+    padding-bottom: 0.9rem;
+    background-color: rgba(11, 12, 14, 0.95) !important;
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-size: 1.2rem;
+    letter-spacing: 0.15em !important;
+}
+
+.navbar-nav .nav-link {
+    font-size: 0.95rem;
+    padding: 6px 12px !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--brand-neon-red) !important;
+}
+
+/* Rounded Soft Active Tab Layout */
+.active-link {
+    color: #FFFFFF !important;
+    background-color: rgba(225, 29, 72, 0.12) !important;
+    border-bottom: 2px solid var(--brand-neon-red);
+    border-radius: var(--brand-radius-sm) var(--brand-radius-sm) 0 0;
+}
+
+/* --- Hero Element Geometric 3D Block --- */
+.hero-visual-container {
+    width: 100%;
+    max-width: 440px;
+    height: 340px;
+    background: linear-gradient(135deg, #241417 0%, var(--brand-deep-black) 100%);
+    border: 1px solid rgba(225, 29, 72, 0.15) !important;
+    border-radius: var(--brand-radius-lg) !important;
+    box-shadow: var(--brand-shadow-lg);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease;
+}
+
+.hero-visual-container:hover {
+    transform: translateY(-8px) scale(1.01);
+    border-color: rgba(225, 29, 72, 0.4) !important;
+    box-shadow: 0 25px 50px rgba(225, 29, 72, 0.15);
+}
+
+/* --- Inputs & Forms Modern Layout --- */
+.form-control, .form-select {
+    border-radius: var(--brand-radius-md) !important;
+    background-color: #272A30 !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: #FFFFFF !important;
+    padding: 0.75rem 1.1rem;
+    transition: all 0.25s ease;
+}
+
+.form-control::placeholder {
+    color: #64748B !important;
+    opacity: 1;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--brand-neon-red) !important;
+    box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.18) !important;
+    background-color: #1E2022 !important;
+}
+
+/* --- Premium Buttons System --- */
+.btn {
+    border-radius: var(--brand-radius-md) !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.02em;
+    padding: 0.7rem 1.5rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Neon Red Button */
+.btn-brand-light {
+    background-color: var(--brand-neon-red) !important;
+    color: #FFFFFF !important;
+    border: 1px solid var(--brand-neon-red) !important;
+    box-shadow: 0 4px 14px rgba(225, 29, 72, 0.3);
+}
+
+.btn-brand-light:hover {
+    background-color: #FFFFFF !important;
+    color: var(--brand-deep-black) !important;
+    border-color: #FFFFFF !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);
+}
+
+/* Glassy Border Dark Button */
+.btn-brand-outline {
+    background-color: transparent !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.btn-brand-outline:hover {
+    background-color: var(--brand-neon-red) !important;
+    border-color: var(--brand-neon-red) !important;
+    transform: translateY(-2px);
+}
+
+/* --- Luxury Cards Setup --- */
+.card {
+    background-color: var(--brand-deep-black) !important;
+    border-radius: var(--brand-radius-lg) !important;
+    border: 1px solid rgba(255, 255, 255, 0.04) !important;
+    box-shadow: var(--brand-shadow-lg);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(225, 29, 72, 0.35) !important;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.66) !important;
+}
+
+/* Icons auto-tint to neon crimson red */
+.card .bi, .fs-1 .bi, .fs-2 .bi {
+    color: var(--brand-neon-red) !important;
+}
+
+/* Badges styling */
+.badge {
+    border-radius: var(--brand-radius-sm) !important;
+    background-color: rgba(0, 0, 0, 0.77) !important;
+    color: var(--brand-neon-red) !important;
+    border: 1px solid rgba(225, 29, 72, 0.2) !important;
+}
+
+/* --- Global Scrollbar System --- */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: var(--brand-deep-black);
+}
+::-webkit-scrollbar-thumb {
+    background: #232529;
+    border: 2px solid var(--brand-deep-black);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--brand-neon-red);
+}
+
+.banner {
+    background-image: linear-gradient(135deg, rgba(234, 182, 14, 0.15), rgba(11, 12, 14, 0.15)), url('assets\photo-1544218159-ee555140c5b0.avif');
+    background-size: cover;
+    background-position: center;
+    border-radius: var(--brand-radius-lg) !important;
+    box-shadow: var(--brand-shadow);
+}
+.auth-wrapper {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            background-color: var(--brand-deep-black);
+        }
+        .auth-container {
+            width: 100%;
+            max-width: 450px; /* Login card is slightly narrower for better visuals */
+        }
+        .form-group {
+            margin-bottom: 1.2rem;
+            display: flex;
+            flex-direction: column;
+        }
+        .form-group label {
+            margin-bottom: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--brand-text-muted);
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+        .toggle-text {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+        }
+        .toggle-text a {
+            color: var(--brand-neon-red);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .toggle-text a:hover {
+            text-decoration: underline;
+        }
+
+            <style>
+        .auth-wrapper {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            background-color: var(--brand-deep-black);
+        }
+        .auth-container {
+            width: 100%;
+            max-width: 550px;
+        }
+        .form-row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 1rem;
+        }
+        .form-group {
+            flex: 1;
+            margin-bottom: 1rem;
+            display: flex;
+            flex-direction: column;
+        }
+        .form-group label {
+            margin-bottom: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--brand-text-muted);
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+        .toggle-text {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+        }
+        .toggle-text a {
+            color: var(--brand-neon-red);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .toggle-text a:hover {
+            text-decoration: underline;
+        }
+    </style>
